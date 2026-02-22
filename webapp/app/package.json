@@ -16,7 +16,7 @@
   ],
   "dependencies": {
     "vtracer": "file:../pkg",
-    "webpack": "^4.41.5"
+    "webpack": "^5.105.2"
   },
   "devDependencies": {
     "webpack-cli": "^3.3.11",
